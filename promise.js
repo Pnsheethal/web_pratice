@@ -32,7 +32,7 @@
 // })
 
 
-//*  ATM withdrawal
+//* 3  ATM withdrawal
 // let balance=5000
 // let amount=3000
 // function withdraw(){
