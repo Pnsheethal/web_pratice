@@ -37,38 +37,38 @@
 
 
 
-const students = [
-    { name: "Aadi", marks: 85 },
-    { name: "Rahul", marks: 75 },
-    { name: "Sneha", marks: 92 },
-    { name: "Priya", marks: 78 },
-    { name: "Kiran", marks: 65 }
-];
+// const students = [
+//     { name: "Aadi", marks: 85 },
+//     { name: "Rahul", marks: 75 },
+//     { name: "Sneha", marks: 92 },
+//     { name: "Priya", marks: 78 },
+//     { name: "Kiran", marks: 65 }
+// ];
 
 // 1. Filter students who passed (marks >= 35).
-let passed = students.filter((pass)=>pass.marks>=35)
-console.log(passed);
+// let passed = students.filter((pass)=>pass.marks>=35)
+// console.log(passed);
 
 
 // 2. Find the student who scored the highest marks.
-let higheststudent=students.reduce((highest,student)=>{
-    return student.marks>highest.marks?student:highest
-})
-console.log(higheststudent);
+// let higheststudent=students.reduce((highest,student)=>{
+//     return student.marks>highest.marks?student:highest
+// })
+// console.log(higheststudent);
 
 // 3. Calculate the average marks.
-let avgmarks = students.reduce((sum,student)=>{
-    return sum+student.marks
-},0)/students.length
-console.log(avgmarks);
+// let avgmarks = students.reduce((sum,student)=>{
+//     return sum+student.marks
+// },0)/students.length
+// console.log(avgmarks);
 
 
 // 4. Create a new array containing only student names.
-let arrnames = students.map(student=>student.name)
-console.log(arrnames);
+// let arrnames = students.map(student=>student.name)
+// console.log(arrnames);
 
 // 5. Sort students based on marks in descending order without modifying the original array.
-let sortarr = [...students].sort((a,b)=>b.marks-a.marks)
-console.log(students);
+// let sortarr = [...students].sort((a,b)=>b.marks-a.marks)
+// console.log(students);
 
-console.log(sortarr);
+// console.log(sortarr);
