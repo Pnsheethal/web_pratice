@@ -53,13 +53,39 @@
 // console.log(a+b);
 
 
-console.log("5"+5);
-console.log("5"-5);
-console.log("5"*2);
-console.log("10" /2);
-console.log(5+true);
-console.log(Number("heloo"));
-console.log(Boolean("false"));
+// console.log("5"+5);
+// console.log("5"-5);
+// console.log("5"*2);
+// console.log("10" /2);
+// console.log(5+true);
+// console.log(Number("heloo"));
+// console.log(Boolean("false"));
+
+
+//* Edge Cases in typecasting
+
+//^ string to number
+// console.log(Number("25.5"));
+// console.log(parseInt("253.2")); //* reomove the decimal
+// console.log(parseFloat("22.5"));  //* if it have in flote it will give in float but if the value don't have the floating it will not convert it into float 
+// console.log(Number("25abc")); //* NAN
+
+//^ Number to boolean
+// console.log(Boolean(0)); //* false
+// console.log(Boolean(1));  //* true
+// console.log(Boolean(-1));  //* true
+// console.log(Boolean(NaN));  //* false
+// console.log(Boolean(Infinity));  //* true
+
+//^ boolean to string
+console.log(Boolean("")); //* false
+console.log(Boolean("  ")); //* true
+console.log(Boolean("false"));  //*true
+
+
+
+
+
 
 
 
