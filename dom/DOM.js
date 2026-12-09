@@ -15,20 +15,20 @@
 // console.log(heading);  //*HTMLCollection(3) [h1, h1, h1]
 
 //~ queryselector()
-// let heading =document.querySelector('h1')
+// let heading =document.querySelector('h2')
 // console.log(heading);
 
 //~ queryselectorall()
-// let heading =document.querySelectorAll('h1')
+// let heading =document.querySelectorAll('h2')
 // console.log(heading);  //* NodeList(3) [h1, h1, h1]
 
 //* Modifying HTML content
 
 //~ innerHTML 
-let section = document.getElementsByTagName('section')[0]
+let section = document.getElementsByTagName('section')[1]
 // console.log(section);  //* HTMLCollection [section]
-// console.log(section.innerHTML);
-section.innerHTML="<h2>Hello from Javascripte</h2>  "
+console.log(section.innerHTML);
+// section.innerHTML="<h2>Hello from Javascripte</h2>  "
 
 
 
