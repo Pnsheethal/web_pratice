@@ -59,9 +59,9 @@
 // b=100
 // console.log(b);
 
-const c;
-c=200
-console.log(c); //* not possible
+// const c;
+// c=200
+// console.log(c); //* not possible
 
 
 
